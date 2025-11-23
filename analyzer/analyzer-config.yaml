@@ -1,0 +1,26 @@
+# Configuration for Information-Theory-Based Presentation Optimizer
+
+thresholds:
+  cognitive_load: 7       # Max chunks per slide (Miller's Law 7±2)
+  entropy_bits: 2.5       # Max Shannon entropy (bits)
+  gini_coefficient: 0.4   # Max distribution inequality (0-1)
+
+weights:
+  heading_h2: 1.0
+  heading_h3: 0.5
+  bullet: 1.0
+  sentence: 1.0
+  mermaid_node: 1.0
+  mermaid_edge: 0.5
+  table_row: 1.0
+  code_line: 0.5
+  image: 1.0
+  comment: 0.0
+
+brand:
+  header_logo: "Capital One"
+  footer_logo: "Accenture"
+  exemptions:
+    - "hero"
+    - "break"
+    - "title"
