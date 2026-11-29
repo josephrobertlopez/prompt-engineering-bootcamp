@@ -1,5 +1,9 @@
 # Prompt Engineering Bootcamp
 
+> **Status:** Earlier version of the workshop. The current one is [PromptEngineeringBootcamp](https://github.com/josephrobertlopez/PromptEngineeringBootcamp).
+>
+> **Family:** Prompt engineering
+
 Industry-standard workshop materials for teaching prompt engineering to developers.
 
 **Research-backed:**
